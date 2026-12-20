@@ -78,3 +78,7 @@ The response includes these fields.
 ## Scope
 
 This is a local portfolio project using synthetic data. The APIs are intended for loopback and the private Compose network. A public deployment would need authentication, rate limits, and production observability.
+
+## Report details
+
+The peakStart field identifies the earliest peak interval in UTC, or null for an empty site. Costs round once to whole cents with half cents rounded up.

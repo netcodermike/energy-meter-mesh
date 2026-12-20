@@ -69,6 +69,37 @@
       {
         "error": "Reading already exists with a different value"
       }
+    ],
+    [
+      "Round a half cent and identify the peak",
+      {
+        "site": "Half",
+        "rateCents": 100,
+        "readings": [
+          {
+            "start": "2026-11-11T15:00:00Z",
+            "wh": 145
+          }
+        ]
+      },
+      200,
+      {
+        "costCents": 15,
+        "peakStart": "2026-11-11T15:00:00+00:00"
+      }
+    ],
+    [
+      "Empty site",
+      {
+        "site": "Empty",
+        "rateCents": 0,
+        "readings": []
+      },
+      200,
+      {
+        "peakStart": null,
+        "costCents": 0
+      }
     ]
   ]
 }
